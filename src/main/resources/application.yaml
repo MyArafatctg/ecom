@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: ecom
+  datasource:
+    url: jdbc:mysql://localhost:3306/ecom
+    username: root
+    password: Arafat@1122
+  jpa:
+    show-sql: true
+    hibernate:
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+      ddl-auto: none
+  jwt:
+    secret: 6930742c-2540-8321-9b07-765aab38d9ab
+    accessTokenExpiration: 300 # 5m
+    refreshTokenExpiration: 86400 # 1 day
